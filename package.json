@@ -76,7 +76,7 @@
     "pod-install": "0.3.10",
     "react": "19.3.0",
     "react-native": "0.88.1",
-    "react-native-builder-bob": "0.44.1",
+    "react-native-builder-bob": "0.44.2",
     "react-native-safe-area-context": "~5.11.1",
     "release-it": "21.2.0",
     "typedoc": "0.28.20",
