@@ -21,7 +21,7 @@ jobs:
           # full history has to be present -- a shallow clone breaks it.
           fetch-depth: 0
       - name: Setup mise
-        uses: jdx/mise-action@a5ec3d509d64a7ab52a24d42140b1d69468bb72d # v5
+        uses: jdx/mise-action@bc30249b41c81d3b2b854c6d75811b645312ae9f # v5
       - name: Setup pnpm
         uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6
         with:
